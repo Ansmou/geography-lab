@@ -60,7 +60,7 @@ NEXT.episode({
     {who:'ilyas',face:'smug',say:'Hmm. A beard is not a job, Taimur. But I think mine is a little neater.'},
     {who:'ilyas',face:'smug',say:'Farmers grow two kinds of crop. A {{food-crop}} is grown mainly to eat, like the golden wheat of this spring harvest. A {{cash-crop}} is grown mainly to sell, like cotton and sugarcane.'},
     {who:'ilyas',face:'happy',say:'Rice is both. Families eat it here, and it is also sold to other countries. So one crop can be a food crop and a cash crop.'},
-    {who:'ilyas',face:'smug',say:'Crops also have sowing seasons. Rabi crops are sown in winter and cut in spring, like wheat. Kharif crops are sown in the hot summer, like cotton, rice and sugarcane.'},
+    {who:'ilyas',face:'smug',say:'Crops also have sowing seasons. Rabi crops are sown in winter and cut in spring, like wheat. Kharif crops are sown in the hot summer, like cotton and rice.'},
     {who:'inaya',face:'think',say:'Now a pretend village, not a real one. 20 people there have jobs, and 12 of them work on farms. Farm work is primary. The others do jobs like milling flour or keeping a shop.'}
   ],
   why:[

@@ -1,6 +1,6 @@
 /* World 2, chapter 4: Reading a Climate Graph (toy: canvas, 10+, one subtract). Case: The Case of the Dizzy Weather Vane, suspect 4: Sitara's mixed-up graph (ruled out).
    Data (real long-term averages, about, rounded; PLACES below is the single source for the toy, the story and the questions):
-   Karachi temp 19..31 (range 12), rain year 200; Lahore 13..34 (range 21), year 630, July 190; Quetta 4..27 (range 23), year 250, wettest Jan/Feb 50;
+   Karachi temp 19..31 (range 12), rain year 200; Lahore 13..34 (range 21), year 630, July 190; Quetta 5..29 (range 24), year 250, wettest Jan/Feb 50;
    Murree 3..22 (range 19), year 1,700, July 330. */
 (function(){
 var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -8,7 +8,7 @@ var MI=['J','F','M','A','M','J','J','A','S','O','N','D'];
 var PLACES=[
   {n:'Karachi',kind:'coast',t:[19,21,25,28,30,31,30,29,29,28,24,20],r:[5,5,5,0,0,15,70,60,20,5,5,10]},
   {n:'Lahore',kind:'lowland plain',t:[13,16,21,27,32,34,32,31,30,26,19,14],r:[20,30,25,20,20,60,190,180,60,10,5,10]},
-  {n:'Quetta',kind:'dry upland',t:[4,6,11,16,21,26,27,26,21,15,9,6],r:[50,50,45,20,10,5,15,10,0,5,10,30]},
+  {n:'Quetta',kind:'dry upland',t:[5,7,13,18,23,27,29,28,23,17,11,7],r:[50,50,45,20,10,5,15,10,0,5,10,30]},
   {n:'Murree',kind:'highland',t:[3,4,9,14,19,22,21,20,18,14,9,5],r:[100,120,150,110,80,130,330,320,170,80,50,60]}
 ];
 PLACES.forEach(function(P){var hi=0,lo=0,s=0;P.t.forEach(function(v,i){if(v>P.t[hi])hi=i;if(v<P.t[lo])lo=i;});P.r.forEach(function(v){s+=v;});P.hi=hi;P.lo=lo;P.year=s;P.range=P.t[hi]-P.t[lo];});
@@ -41,7 +41,7 @@ NEXT.episode({
   predict:{q:'On a climate graph, what do the blue bars show?',c:'cgraph-read',truth:'rain',opts:[
     {k:'rain',label:'The rain in each month',icon:'<svg viewBox="0 0 100 100"><rect x="14" y="52" width="14" height="36" fill="#4a9ad8"/><rect x="34" y="34" width="14" height="54" fill="#4a9ad8"/><rect x="54" y="62" width="14" height="26" fill="#4a9ad8"/><rect x="74" y="44" width="14" height="44" fill="#4a9ad8"/><path d="M20 12q-5 8 0 11q5-3 0-11ZM50 8q-5 8 0 11q5-3 0-11ZM80 12q-5 8 0 11q5-3 0-11Z" fill="#2f6fb0"/></svg>'},
     {k:'temp',label:'The temperature in each month',icon:'<svg viewBox="0 0 100 100"><rect x="40" y="10" width="20" height="60" rx="10" fill="#fff" stroke="#46647f" stroke-width="4"/><rect x="46" y="30" width="8" height="40" fill="#e2574c"/><circle cx="50" cy="76" r="14" fill="#e2574c" stroke="#46647f" stroke-width="4"/></svg>',m:'cgraph-swap'}]},
-  toyTip:'Press + to change the place. Drag along the graph to read one month. Then tap the hottest red dot and the coldest red dot. The numbers are real ones, rounded to easy numbers.',
+  toyTip:'Press + to change the place. Drag along the graph to read one month. Then tap the hottest red dot and the coldest red dot. The numbers are real ones, rounded to easy numbers. Murree\u2019s are the least certain.',
   toy:function(api){
     var S=api.state;
     var X0=56,X1=462,Y0=68,Y1=248,CW=(X1-X0)/12,RMAX=350,TMAX=40;
@@ -152,9 +152,9 @@ NEXT.episode({
     {q:'Now Karachi, on the coast. Its hottest month is 31 \u00B0C and its coldest is 19 \u00B0C.',
       steps:['Find the hottest month: 31 \u00B0C.','Find the coldest month: 19 \u00B0C.','Take away: 31 - 19 = 12.'],blank:2,
       ask:{type:'num',c:'cgraph-range',q:'Karachi: hottest month 31 \u00B0C, coldest month 19 \u00B0C. What is its temperature range?',a:12,unit:'\u00B0C',min:0,max:60,step:1,wrong:{'50':'cgraph-add','31':'cgraph-hot'},hint:'Take the coldest month away from the hottest month.',why:'31 - 19 = 12 \u00B0C. The range is the hottest minus the coldest.'}},
-    {q:'Last one, all on your own. Quetta is high, dry ground. Its hottest month is 27 \u00B0C and its coldest is 4 \u00B0C.',
-      steps:['Hottest month: 27 \u00B0C. Coldest month: 4 \u00B0C.','Take away: 27 - 4 = 23.'],
-      ask:{type:'num',c:'cgraph-range',q:'Quetta: hottest month 27 \u00B0C, coldest month 4 \u00B0C. What is its temperature range?',a:23,unit:'\u00B0C',min:0,max:60,step:1,wrong:{'31':'cgraph-add','27':'cgraph-hot'},hint:'Take the coldest month away from the hottest month.',why:'27 - 4 = 23 \u00B0C. You take away; you do not add.'}}
+    {q:'Last one, all on your own. Quetta is high, dry ground. Its hottest month is 29 \u00B0C and its coldest is 5 \u00B0C.',
+      steps:['Hottest month: 29 \u00B0C. Coldest month: 5 \u00B0C.','Take away: 29 - 5 = 24.'],
+      ask:{type:'num',c:'cgraph-range',q:'Quetta: hottest month 29 \u00B0C, coldest month 5 \u00B0C. What is its temperature range?',a:24,unit:'\u00B0C',min:0,max:60,step:1,wrong:{'34':'cgraph-add','29':'cgraph-hot'},hint:'Take the coldest month away from the hottest month.',why:'29 - 5 = 24 \u00B0C. You take away; you do not add.'}}
   ],
   turn:[
     {type:'teach',c:'cgraph-read',q:'Topi read a note about a {{climate-graph}}: "The blue bars show how hot each month is." Is the note right?',opts:['No: bars show rain, and the line shows heat',{t:'Yes: bars show heat, and the line shows rain',m:'cgraph-swap'},{t:'No: the tallest bar is a whole year of rain',m:'cgraph-total'}],a:0,uses:['climate-graph'],hint:'Blue bars and a red line: which one is the rain?',why:'A climate graph shows rain as bars and temperature as a line, month by month. Each bar is one month, not the whole year.'},
