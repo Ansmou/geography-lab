@@ -1,0 +1,15 @@
+{
+  "id": "geography-lab",
+  "repo": "geography-lab",
+  "name": "Geography",
+  "shortName": "Geography",
+  "title": "Geography: story lessons for ages 8 to 12 | Learn with Famza",
+  "description": "Geography told as a story for ages 8 to 12: maps, weather, people and our planet. It builds ideas children meet later at IGCSE and O Level.",
+  "about": "Geography is a set of story lessons for children aged 8 to 12. At Nuqta Junction, an old railway stop turned survey office, children solve cases about maps, weather and water, people and resources, and the whole planet. It builds the ideas children meet later at IGCSE and O Level.",
+  "icon": "🧭",
+  "themeColour": "#1f4e5f",
+  "offline": true,
+  "notes": [
+    "The maps are simple sketches and are not to scale."
+  ]
+}
