@@ -59,7 +59,7 @@ NEXT.episode({
     {who:'inaya',face:'cheer',say:'Fire, layers, squeeze: three ways for rocks, you see. So salt is a rock, as true as can be.'},
     {who:'topi',face:'cheer',say:'Salt is a rock, and a food too. Topi still sprinkles it on worms. Hoop!'},
     {who:'ilyas',face:'smug',say:'Rocks are made of {{mineral|minerals}}. A mineral is a natural material with its own make-up, the way a wall is made of bricks.'},
-    {who:'ilyas',face:'happy',say:'Some minerals hold metal. Copper and gold come from rocks in Balochistan, and so does chromite, a mineral that gives the metal chromium. Iron ore, rock with iron in it, comes from Punjab.'},
+    {who:'ilyas',face:'happy',say:'Some minerals hold metal. Copper and gold come from rocks in Balochistan, and so does chromite, a mineral that gives the metal chromium. Iron ore, rock with iron in it, is found in Balochistan and Punjab.'},
     {who:'ilyas',face:'happy',say:'Other minerals are not metals, but they are very useful. Limestone is crushed and heated to make cement. Soft white gypsum goes into plaster. Marble, from Khyber Pakhtunkhwa, makes floors and walls.'},
     {who:'ilyas',face:'happy',say:'Khewra is one of the oldest and largest salt mines in the world, and its rock salt is pink. People eat salt, so rock salt is both a rock and a food.'},
     {who:'ilyas',face:'think',say:'Digging rock makes dust and leaves holes in hills. So careful miners work safely, fill holes in, and plant trees back, like the baby trees from crate one.'},

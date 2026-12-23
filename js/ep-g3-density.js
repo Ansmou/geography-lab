@@ -226,7 +226,7 @@ NEXT.episode({
     {who:'inaya',face:'worry',say:'I thought dark looked empty, like night. So the busiest place got a pale tile! But on this key, dark means MANY people. Oh no.'},
     {who:'inaya',face:'cheer',say:'Ha! Score sheet: Inaya, one slip. The 4:15 has never admitted even one.'},
     {who:'ilyas',face:'smug',say:'A {{choropleth-map}} colours each area by a number, and a key says what each colour means. Here dark means many people. Another map might use dark for something else, so always read its key.'},
-    {who:'ilyas',face:'happy',say:'The {{population}} of a place is the number of people who live there. Pakistan has about 240 million people. That is a very big population.'},
+    {who:'ilyas',face:'happy',say:'The {{population}} of a place is the number of people who live there. At the 2023 count, Pakistan had about 240 million people. That is a very big population.'},
     {who:'ilyas',face:'think',say:'But crowded is a different idea. {{population-density}} is how many people live in each square kilometre, a square 1 km wide and 1 km long. Our squares are all 1 km², so each count of dots IS the density.'},
     {who:'taimur',face:'happy',say:'I counted the busiest square and got 61. Then I counted again and got 60. One dot was hiding!'},
     {who:'ilyas',face:'think',say:'Topi, a big district can hold many people in total and still be thinly spread. Crowded means many people in each square kilometre. All our squares are the same size, so the counts are a fair test.'},
