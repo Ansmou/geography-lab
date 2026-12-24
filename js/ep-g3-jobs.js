@@ -13,7 +13,7 @@ NEXT.misc({id:'jobs-shop',c:'jobs-sectors',kid:'A shopkeeper handles things all 
 NEXT.misc({id:'jobs-rice',c:'jobs-crops',kid:'Many people first think rice is only a food crop. Rice is also sold to other countries, so it is a food crop and a cash crop.',parent:'Children often put each crop in one box only.',talk:'Ask: can a crop be eaten at home and sold abroad too?'});
 NEXT.misc({id:'jobs-add',c:'jobs-sectors',kid:'Picture everyone who has a job. “Not on farms” means take the farm workers away from everyone, so the answer is smaller than the whole. Do not add.',parent:'Children sometimes add the two numbers instead of taking one away.',talk:'Ask: 20 children, 12 wearing hats. How many have no hat? Can the answer be bigger than 20?'});
 NEXT.misc({id:'jobs-machine',c:'jobs-sectors',kid:'A common idea is that any job with a machine is secondary. But a truck driver makes nothing: he moves things for people, which is a service.',parent:'Children often link secondary jobs with machines, not with making things.',talk:'Ask: does a bus driver make something new, or take people somewhere?'});
-NEXT.misc({id:'jobs-rabi',c:'jobs-crops',kid:'Rabi and kharif are named for when the crop is sown, not cut: rabi crops go in the ground in winter, kharif crops in summer.',parent:'Children often mix up the sowing season with the harvest season.',talk:'Ask: wheat is cut in spring. When was it sown?'});
+NEXT.misc({id:'jobs-rabi',c:'jobs-crops',kid:'Look at both ends of the season. Rabi crops go in the ground in winter and are cut in spring. Kharif crops go in the ground in summer and are cut in autumn.',parent:'Children often mix up the sowing season with the harvest season.',talk:'Ask: wheat is cut in spring. When was it sown?'});
 NEXT.misc({id:'jobs-cottonfood',c:'jobs-crops',kid:'You are not alone if you think cotton is a food crop, as we use it daily. A food crop is one we mainly eat. Cotton goes to the mill, so it is a cash crop.',parent:'Children often mix up a crop we use daily with a crop we eat.',talk:'Ask: do we eat our cotton shirts? Where does cotton go from the farm?'});
 
 NEXT.episode({
@@ -74,12 +74,12 @@ NEXT.episode({
     {c:'jobs-crops',q:'A farmer grows rice. What kind of crop is rice?',opts:['Both: eaten here and sold abroad',{t:'Just a food crop: rice is for eating',m:'jobs-rice'},{t:'Just a cash crop: rice is for selling'}],a:0,hint:'Think about who eats rice and who else buys it.',why:'Families eat rice here, and it is also sold to other countries. So it is a food crop and a cash crop.'},
     {type:'fill',c:'jobs-crops',q:'Farmers grow cotton mainly to sell it to the mill. Cotton is a ___.',bank:['cash crop',{t:'food crop',m:'jobs-cottonfood'},'sector'],a:'cash crop',uses:['cash-crop'],hint:'Is cotton grown mainly to eat, or mainly to sell?',why:'Cotton goes to the mill and is sold for money, so it is a cash crop.'},
     {type:'order',c:'jobs-sectors',q:'Put the cotton\u2019s journey in order, from the start.',items:['A farmer grows cotton in a field','The mill makes cloth from the cotton','A shop sells the cloth'],why:'The farmer grows the cotton (primary), the mill makes cloth (secondary), and the shop sells it (tertiary).'},
-    {c:'jobs-crops',hard:true,q:'A farmer sows wheat in November and cuts it in April. What kind of crop is wheat?',opts:['Rabi, because it is sown in winter',{t:'Kharif, because it is cut in spring',m:'jobs-rabi'},{t:'Neither: wheat is sown at any time'}],a:0,hint:'Rabi and kharif are named for when a crop is sown, not when it is cut.',why:'Wheat goes in the ground in winter, so it is rabi. Rabi and kharif are named for the sowing season.'},
+    {c:'jobs-crops',hard:true,q:'A farmer sows wheat in November and cuts it in April. What kind of crop is wheat?',opts:['Rabi, because it is sown in winter',{t:'Kharif, because it is cut in spring',m:'jobs-rabi'},{t:'Neither: wheat is sown at any time'}],a:0,hint:'Rabi crops grow through the cold months. Kharif crops grow through the hot months.',why:'Wheat goes in the ground in winter and is cut in spring, so it is a rabi crop. The word rabi means spring, the time of the harvest.'},
     {c:'jobs-sectors',transfer:true,q:'In a seaside town, which job is a primary job?',opts:['Catching crabs along the sandy beach',{t:'Watching swimmers as a lifeguard',m:'jobs-outdoor'},{t:'Building boats from wood in a shed',m:'jobs-mill'}],a:0,hint:'Primary takes things from nature. Which job does that?',why:'Catching crabs takes from nature. A lifeguard gives a service, and a boat builder makes things, even though the wood came from trees.'}
   ],
   more:[
     {type:'num',c:'jobs-sectors',q:'In a pretend town, 30 people have jobs. 9 catch fish and 8 make cloth. All the others teach, drive or sell things. How many have tertiary jobs?',a:13,unit:'people',min:0,max:60,step:1,wrong:{'47':'jobs-add'},
-      hint:'Take the mill workers away from everyone with a job.',
+      hint:'Take away the people who catch fish and the people who make cloth.',
       why:'Teaching, driving and selling are services, so they are tertiary. 9 + 8 = 17 people do other jobs, and 30 - 17 = 13.'},
     {c:'jobs-sectors',q:'Which of these people does a secondary job?',
       opts:[{t:'A shopkeeper who sells bread all day',m:'jobs-shop'},'A baker who makes bread from flour',{t:'A driver who runs a big lorry engine',m:'jobs-machine'}],a:1,
@@ -87,8 +87,8 @@ NEXT.episode({
       why:'The baker makes a new thing, bread. Selling and driving are services.'},
     {c:'jobs-crops',q:'A farmer sows cotton in the hot summer. Is cotton a rabi crop or a kharif crop?',
       opts:[{t:'Rabi, as it is cut when days cool',m:'jobs-rabi'},'Neither, as we cannot eat cotton','Kharif, as it is sown in summer'],a:2,
-      hint:'The name comes from the time of sowing.',
-      why:'Kharif crops are sown in the hot summer. The sowing time gives the name.'},
+      hint:'Which crops go in the ground in the hot months?',
+      why:'Kharif crops are sown in the hot summer and cut in autumn. The word kharif means autumn.'},
     {c:'jobs-crops',q:'Farmers grow a pretend plant and sell it all to a rope maker. Nobody eats it. What kind of crop is it?',
       opts:['A cash crop, as it is grown to sell',{t:'A food crop, as we use rope every day',m:'jobs-cottonfood'},'A food crop, as it grows on a farm'],a:0,
       hint:'A food crop is grown mainly to eat.',

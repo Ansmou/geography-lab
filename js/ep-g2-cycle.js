@@ -7,7 +7,7 @@ PL.word({id:'precipitation',w:'precipitation',say:'pre-SIP-ih-TAY-shun',room:'2.
 PL.word({id:'groundwater',w:'groundwater',say:'GROUND-waw-ter',room:'2.2',mean:'Water that has soaked into the soil and rocks and is stored underground. A well can reach it.',ex:'The village well draws up groundwater.',root:'Joins the words ground and water.',ur:'زیرِ زمین پانی',formal:'Groundwater is water held in the soil and rock beneath the surface.'});
 
 NEXT.concept({id:'cycle-loop',name:'The same water goes round and round',world:'g2',room:'2.2',sum:'Water goes up as vapour, forms clouds, falls as rain or snow and flows back to the sea. It is the same water going round again and again.',dinner:'Where does a puddle go when it dries? Where might that water be next week?',home:'Put a saucer of water in the sun and mark the water level each hour.'});
-NEXT.concept({id:'cycle-cloud',name:'How clouds form',world:'g2',room:'2.2',sum:'Evaporation needs no boiling. Water vapour is invisible. Clouds are tiny drops of liquid water, not steam.',dinner:'Why does a cold glass of water get wet on the outside on a hot day?',home:'Watch a kettle: find the clear gap by the spout before the white puff.'});
+NEXT.concept({id:'cycle-cloud',name:'How clouds form',world:'g2',room:'2.2',sum:'Evaporation needs no boiling. Water vapour is invisible. Clouds are tiny drops of water, not steam. Very high, cold clouds are tiny bits of ice.',dinner:'Why does a cold glass of water get wet on the outside on a hot day?',home:'Ask a grown-up to boil a kettle. Stand well back, because steam burns. Can you see the clear gap by the spout before the white puff?'});
 
 NEXT.misc({id:'cycle-steam',c:'cycle-cloud',kid:'Lots of people think clouds are steam. A cloud is made of tiny drops of liquid water. Vapour itself is invisible.',parent:'Children often say clouds are steam or smoke.',talk:'Ask: what is a cloud made of? Is the white puff from a kettle really vapour?'});
 NEXT.misc({id:'cycle-boil',c:'cycle-cloud',kid:'Water does not have to boil to evaporate. A puddle dries on a warm day with no boiling at all.',parent:'Children often think evaporation only happens when water boils.',talk:'Ask: how does washing dry on a line? Did anyone boil it?'});
@@ -150,7 +150,7 @@ NEXT.episode({
     {who:'ilyas',face:'smug',say:'{{evaporation}} is liquid water turning into invisible vapour that rises into the air. The sun\u2019s warmth speeds it up. No boiling is needed.'},
     {who:'ilyas',face:'smug',say:'High up it is cold. The vapour cools and turns into tiny drops. That is {{condensation}}, and the drops together make a cloud.'},
     {who:'ilyas',face:'smug',say:'When the drops grow big and heavy they fall. Rain, and snow when it is freezing, are {{precipitation}}.'},
-    {who:'ilyas',face:'smug',say:'Some rain soaks into the soil and rocks. Water stored underground is {{groundwater}}, and a well can reach it. Rivers carry the rest to the sea.'},
+    {who:'ilyas',face:'smug',say:'Some rain soaks into the soil and rocks. Water stored underground is {{groundwater}}, and a well can reach it. Rivers carry some to the sea, and a lot goes back into the air from soil and plants.'},
     {who:'inaya',face:'think',say:'Now the kettle. See the clear gap by the spout? That is the invisible vapour. The white puff is tiny drops, just like a cloud.'},
     {who:'ilyas',face:'happy',say:'And that puff fades long before the roof. Suspect two, the kettle: ruled out.'},
     {who:'topi',face:'cheer',say:'Clouds are tiny drops, not steam. Topi saw it from above. Hoop!'},

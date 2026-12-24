@@ -131,7 +131,7 @@ NEXT.episode({
     {who:'inaya',face:'wow',say:'And look at the river below the barrage when all three gates are open in the dry season. It is only a thin stream!'},
     {who:'ilyas',face:'happy',say:'So canal keepers, the people who work the gates, must share the water with care, between the fields and the river below.'},
     {who:'ilyas',face:'smug',say:'Real ones are big. Tarbela Dam on the River Indus was finished in 1976, and Mangla Dam on the River Jhelum in 1967. Sukkur Barrage on the Indus opened in 1932.'},
-    {who:'ilyas',face:'smug',say:'Pakistan has one of the biggest canal systems in the world. On my map our barrage is in square 4222, and the gate keys are on the top shelf, next to the biscuits.'},
+    {who:'ilyas',face:'smug',say:'Pakistan has one of the biggest canal systems in the world. Our own barrage is 10 km from the junction, and the gate keys are on the top shelf, next to the biscuits.'},
     {who:'topi',face:'worry',say:'A barrage sends water, a dam keeps it. Topi was wrong. Crest down. Hoop!'},
     {who:'narrator',say:'The rain stops. A rainbow stretches over the canal. Sitara holds up her flipped umbrella, and it looks like a bowl full of colours.'},
     {who:'inaya',face:'think',say:'Now the last suspect: the canal breeze. Sitara, what is the breeze doing here?'},
@@ -166,7 +166,7 @@ NEXT.episode({
       why:'A shut gate sends nothing to its canal, so that water stays in the river.'}
   ],
   recall:[
-    {c:'hazard-both',q:'Which of these is a drought?',opts:['Weeks and weeks with hardly any rain',{t:'One very hot afternoon with a clear sky',m:'hazard-hot'},{t:'A river rising over its banks'}],a:0,hint:'A drought is a long dry time, not one day.',why:'A drought is a long dry time, weeks or months, with much less rain than usual. One hot afternoon is not a drought.'},
+    {c:'hazard-both',q:'Which of these is a drought?',opts:['Months and months with hardly any rain',{t:'One very hot afternoon with a clear sky',m:'hazard-hot'},{t:'A river rising over its banks'}],a:0,hint:'A drought is a long dry time, not one day.',why:'A drought is a long dry time, months or even years, with much less rain than usual. One hot afternoon is not a drought.'},
     {c:'cycle-loop',q:'Rain soaks into the soil by a well. What is true of that water?',opts:['It is old water and can come up in the well',{t:'It is lost for good, because it went underground',m:'cycle-lost'},{t:'It is brand-new water made by the cloud',m:'cycle-new'}],a:0,hint:'Water keeps going round. A well can reach water that soaked in.',why:'Rain is old water that went up as vapour and came down again. Water that soaks in becomes groundwater, and a well can reach it.'},
     {c:'wx-diff',q:'Fog covered the canal this morning. Is that weather or climate?',opts:['Weather, because it is about this morning',{t:'Climate, because it is what the sky did today',m:'wx-swap'},{t:'Climate, because one morning shows it',m:'wx-oneday'}],a:0,hint:'Weather is for today. Climate is the usual pattern over many years.',why:'Fog this morning is the sky today, so it is weather. Climate is the usual pattern over many years, and one morning cannot show it.'}
   ],
