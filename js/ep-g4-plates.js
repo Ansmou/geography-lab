@@ -207,7 +207,7 @@ NEXT.episode({
   ],
   why:[
     {q:'But WHY do we not feel the plates move?',a:'They move about as slowly as a fingernail grows, so you do not notice it. Sometimes they stick, then slip a little all at once, and that is an earthquake.'},
-    {q:'What should I do in an earthquake?',a:'Drop to the floor, cover your head and neck under a strong table, and hold on until the shaking stops. Do not run outside while it shakes.'},
+    {q:'What should I do in an earthquake?',a:'Drop to the floor, cover your head and neck under a strong table, and hold on until the shaking stops. Do not run outside while it shakes. Ask a grown-up to make a plan for your own home.'},
     {q:'Is the mantle really not lava?',a:'Right. The mantle is hot rock that is mostly solid but flows very slowly, a little like very thick putty. Lava is melted rock that comes out of a volcano.'},
     {q:'Why can the toy grow mountains so fast?',a:'It is a pretend model that speeds time up hugely. Real mountains took millions of years to grow.'}
   ],

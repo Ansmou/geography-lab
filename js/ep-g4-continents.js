@@ -31,7 +31,7 @@ NEXT.episode({
     {who:'topi',face:'smug',say:'Asia is a country. Topi has visited it. Hoop!'},
     {who:'ilyas',face:'think',say:'Hmm, let the map decide. Here is the globe flattened into a sketch: only land and sea, with no lines between countries. Tap each shape to name it.'}
   ],
-  predict:{q:'Which is bigger on a world map: a continent (one of the giant named lands) or a single country?',c:'world-seven',truth:'continent',opts:[
+  predict:{q:'Which is usually bigger on a world map: a continent (one of the giant named lands) or a single country?',c:'world-seven',truth:'continent',opts:[
     {k:'continent',label:'A continent',icon:'<svg viewBox="0 0 100 100"><path d="M14 40 Q22 14 52 18 Q82 14 90 42 Q92 70 64 84 Q44 92 28 76 Q10 62 14 40Z" fill="#e9a15b" stroke="#8a5530" stroke-width="3"/><path d="M40 22 L46 50 L30 74 M46 50 L72 44 M72 44 L76 80" fill="none" stroke="#fff6dc" stroke-width="3"/></svg>'},
     {k:'country',label:'A country',icon:'<svg viewBox="0 0 100 100"><path d="M36 38 Q44 28 58 34 Q68 42 62 56 Q50 66 38 58 Q30 48 36 38Z" fill="#e9a15b" stroke="#8a5530" stroke-width="3"/></svg>',m:'world-country'}]},
   toyTip:'Tap each giant land (a continent) and each giant sea (an ocean) to name it. Then press Find Pakistan. It is a sketch, not to scale.',
@@ -191,7 +191,7 @@ NEXT.episode({
     });
   },
   reveal:[
-    {who:'ilyas',face:'happy',say:function(E){return (E.pred==='continent'?'You said a continent. Yes! ':'You said a country. Hmm, let the map decide: ')+'Pakistan is a country, and so are many others. They all fit inside giant lands, and Asia is one of those.';}},
+    {who:'ilyas',face:'happy',say:function(E){return (E.pred==='continent'?'You said a continent. Yes! ':'You said a country. Hmm, let the map decide: ')+'Pakistan is a country, and so are many others. Nearly all of them fit inside one giant land, and Asia is one of those.';}},
     {who:'ilyas',face:'smug',say:'A {{continent}} is one of the giant lands of the Earth, and most of them hold many countries. Most maps show Asia, Africa, North America, South America, Antarctica, Europe and Australia.'},
     {who:'ilyas',face:'smug',say:'An {{ocean}} is one of the giant seas. The Pacific, Atlantic, Indian, Southern and Arctic all join up into one big sea of the world.'},
     {who:'inaya',face:'wow',say:'The Pacific is HUGE! It wraps round both edges of the sketch. My Atlantic was nowhere near. One slip on the score sheet. Ha ha!'},
